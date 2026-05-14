@@ -1,0 +1,195 @@
+body{
+    color:  #1A1A1A;
+    background: #ee6c9c;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 2% 5% 15% 3%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+h1{
+    color: #a50d45;
+}
+h2{
+    color: #D81B60;
+}
+button{
+    background: #D81B60;
+}
+.container{
+    background:  #FFFFFF;
+    border-radius: 10px;
+}
+.i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main{
+    text-align: center;
+}
+
+.ti{
+    background: #FFFFFF;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+    height: 20px;
+}
+.card img{
+    transition: 2s;
+    border-radius: 10px;
+    max-width: 300px;
+    min-width: 100px;
+}
+
+nav {
+    background-color: #FFFFFF;
+    margin: 3% 7% 2% 10%;
+    /* border: 5px solid rgb(116, 99, 99) ; */
+    padding: 0% 0% 0% 10%;
+}
+
+ ul{
+    padding: 10px;
+    display: flex;
+    justify-content: center; /* centro na parte inferior */
+    align-items: center; /* sobe para o centro da celular*/
+    justify-content: space-around/*espacçamento ao redor*/
+    }
+
+    li{
+         list-style: none;
+    }
+
+nav a {
+    text-decoration: none;
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #D81B60;
+    box-shadow: 5px 5px 10px rgb(218, 129, 195);
+    border-radius: 5px ;
+
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.card{
+    background-color: #ee6c9c;
+    border-radius: 20px;
+}
+.card:hover{
+    box-shadow: 10px #a50d45;
+    background-color: #fca2c3;
+
+}
+
+.card img:hover{
+    transition: 2s;
+    max-width: 350px;
+    min-width: 150px;
+}
+
+.contato{
+    background: #ee6c9c;
+}
+
+.conta{
+    color: #1A1A1A;
+    border: #FFFFFF;
+    justify-content: left;
+}
+
+.form-grupo{
+    color: #1A1A1A;
+    background: #fca2c3;
+}
+.radio{
+    padding: 20px;
+}
+
+
+.form-grupo{
+ text-align: center;
+ justify-content: center;
+ align-items: center;
+ label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+ }
+
+}
+
+.form-grupo input{
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border-radius: 8px;
+
+ }
+
+ label{
+    color: #1A1A1A;
+ }
+
+ button[type="submit"]:hover{
+    background-color: #861841;
+    box-shadow: 5px 5px 10px rgb(255, 255, 255) ;
+ }
+ button[type="submit"]{
+    width: 20%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 5px;
+ }
+ .caixa{
+    margin-top: 2%;
+    background: #fca2c3;
+    border-radius: 8px;
+    max-width: 700px;
+    min-width: 300px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid black;
+    padding: 5px;
+    box-shadow: 1px 5px 10px 1px #FFFFFF;
+ }
+
+ .contato{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+ }
+#form{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   gap: 10px;
+}
